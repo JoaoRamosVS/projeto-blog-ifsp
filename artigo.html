@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Visualizar Artigo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="device-screen">
+        <div class="header">
+            <a href="feed.html">⬅ Voltar</a>
+            <span>Artigo</span>
+            <span></span>
+        </div>
+        
+        <div class="notification-toast">
+            🔔 <b>Expo-Notification:</b> Alguém comentou no seu artigo "O Futuro da Tecnologia"!
+        </div>
+
+        <div class="content">
+            <h2 style="color: var(--primary-color); margin-top: 0; font-size: 1.3em;">O Futuro da Tecnologia</h2>
+            <div class="tags" style="margin-bottom: 12px;">Autor: tech_master | #tecnologia #inovacao</div>
+            
+            <p style="font-size: 0.9em; line-height: 1.5; color: var(--graphite);">
+                Este é o corpo do artigo publicado. Apenas artigos que passaram pela aprovação da moderação (status: publicado) chegam ao feed e tornam-se visíveis para interações como curtidas e novos comentários.
+            </p>
+            
+            <button class="btn btn-secondary" style="margin: 16px 0;">👍 Curtir este Artigo</button>
+
+            <h3 class="section-title">Comentários (12)</h3>
+            
+            <div class="input-group">
+                <textarea rows="2" placeholder="Escreva sua resposta ou opinião..."></textarea>
+                <button class="btn btn-small" style="float: right; margin-top: 6px;">Comentar</button>
+                <div style="clear: both;"></div>
+            </div>
+
+            <!-- Comentário de outro usuário -->
+            <div class="card accent-border" style="padding: 10px; margin-bottom: 8px;">
+                <b style="font-size: 0.85em; color: var(--primary-color);">dev_coder:</b>
+                <p style="font-size: 0.85em; margin: 4px 0;">Análise sensacional! Parabéns pelo texto.</p>
+                <div class="action-links">
+                    <span>👍 4</span>
+                    <span style="color: #c92a2a;">🚩 Reportar</span>
+                </div>
+            </div>
+            
+            <!-- Comentário do próprio autor logado (com opção de remover) -->
+            <div class="card" style="padding: 10px; margin-bottom: 8px; background-color: #f0f4f8;">
+                <b style="font-size: 0.85em; color: var(--secondary-color);">Você (Autor):</b>
+                <p style="font-size: 0.85em; margin: 4px 0;">Fico feliz que tenha gostado!</p>
+                <div class="action-links">
+                    <span style="color: var(--graphite);">🗑 Excluir meu comentário</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

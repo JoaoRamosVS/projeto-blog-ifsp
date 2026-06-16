@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Criar/Editar Artigo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="device-screen">
+        <div class="header">
+            <span>Novo Conteúdo</span>
+            <span>📝</span>
+        </div>
+        <div class="content">
+            <div class="input-group">
+                <label>Título do Artigo</label>
+                <input type="text" placeholder="Insira o título principal">
+            </div>
+            
+            <div class="input-group">
+                <label>Tags Assunto (separadas por vírgula)</label>
+                <input type="text" placeholder="Ex: programacao, mobile, expo">
+            </div>
+            
+            <div class="input-group">
+                <label>Conteúdo</label>
+                <textarea rows="8" placeholder="Comece a redigir seu artigo aqui..."></textarea>
+            </div>
+            
+            <div style="margin-top: 12px; border-top: 1px solid var(--alabaster-grey); padding-top: 12px;">
+                <p style="font-size: 0.85em; text-align: center; margin-bottom: 12px;">
+                    Status Atual: <b style="color: var(--primary-color);">Rascunho</b>
+                </p>
+                
+                <button class="btn btn-secondary">Salvar Alterações (Rascunho)</button>
+                <button class="btn">Enviar para Revisão</button>
+                
+                <button class="btn btn-danger" style="margin-top: 12px; background-color: #c92a2a;">Excluir permanentemente</button>
+            </div>
+        </div>
+        <div class="bottom-nav">
+            <a href="feed.html" class="nav-item">🏠 Feed</a>
+            <a href="criar.html" class="nav-item active">➕ Criar</a>
+            <a href="admin.html" class="nav-item">📊 Admin</a>
+        </div>
+    </div>
+</body>
+</html>

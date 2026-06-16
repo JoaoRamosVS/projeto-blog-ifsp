@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe - Moderação Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="device-screen">
+        <div class="header">
+            <span>Moderação</span>
+            <span>⚙️</span>
+        </div>
+        <div class="content">
+            <h3 class="section-title" style="margin-top: 0;">Métricas Globais</h3>
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <div class="stat-number">142</div>
+                    <div class="stat-label">Artigos Pub.</div>
+                </div>
+                <div class="stat-box secondary">
+                    <div class="stat-number">512</div>
+                    <div class="stat-label">Curtidas</div>
+                </div>
+                <div class="stat-box" style="background-color: var(--graphite);">
+                    <div class="stat-number">8</div>
+                    <div class="stat-label">Denúncias</div>
+                </div>
+            </div>
+
+            <h3 class="section-title">Fila de Revisão (Artigos)</h3>
+            <div class="card" style="border-left: 4px solid var(--primary-color);">
+                <h3>Componentes no React Native</h3>
+                <p style="font-size: 0.8em; margin-bottom: 8px;">Autor: user_dev | Status: Enviado para revisão</p>
+                <div style="display: flex; gap: 6px;">
+                    <button class="btn btn-small" style="margin: 0; flex: 1;">Aprovar ✅</button>
+                    <button class="btn btn-small" style="margin: 0; flex: 1; background-color: var(--graphite);">Rejeitar ❌</button>
+                </div>
+            </div>
+
+            <h3 class="section-title">Moderação de Denúncias</h3>
+            <div class="card" style="border-left: 4px solid #c92a2a; background-color: #fdf2f2;">
+                <h3 style="color: #c92a2a;">Comentário Ofensivo #14</h3>
+                <p style="font-size: 0.8em; margin-bottom: 8px;">Reportado por exceder o limite de flags da comunidade.</p>
+                <button class="btn btn-small" style="background-color: #c92a2a; width: 100%;">Remover do Sistema 🗑</button>
+            </div>
+        </div>
+        <div class="bottom-nav">
+            <a href="feed.html" class="nav-item">🏠 Feed</a>
+            <a href="criar.html" class="nav-item">➕ Criar</a>
+            <a href="admin.html" class="nav-item active">📊 Admin</a>
+        </div>
+    </div>
+</body>
+</html>
